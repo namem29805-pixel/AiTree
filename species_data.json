@@ -1,47 +1,191 @@
 {
   "aeonium": {
-    "display_name": "Aeonium",
-    "species_latin": "Aeonium spp.",
-    "category": "leaf"
+    "display_name": "Sen đá dù",
+    "species_latin": "Aeonuim spp.",
+    "category": "leaf",
+    "care": {
+      "reviewed": true,
+      "light": "Ánh sáng gián tiếp mạnh hoặc nắng nhẹ buổi sáng (3–5 giờ/ngày), tránh nắng gắt buổi trưa.",
+      "humidity_text": "Độ ẩm thấp đến trung bình (30–50%), ưu tiên môi trường thông thoáng.",
+      "temp_text": "18–26°C (cây ngủ đông vào mùa hè nóng trên 30°C).",
+      "soil": "Giá thể thoát nước cực nhanh: 60–70% đá khoáng (Perlite, Pumice, Akadama) trộn 30–40% đất mùn.",
+      "dry_rule": "Đợi giá thể khô hoàn toàn 100% từ mặt chậu xuống đáy mới tưới đẫm.",
+      "water_interval_days": [10, 14],
+      "pets": {
+        "level": "safe",
+        "note": "An toàn, không độc với chó và mèo theo ASPCA."
+      },
+      "sources": [
+        "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/aeonium"
+      ]
+    }
   },
   "aloe_vera": {
-    "display_name": "Nha đam / Aloe Vera",
+    "display_name": "Nha đam",
     "species_latin": "Aloe vera",
-    "category": "leaf"
+    "category": "leaf",
+    "care": {
+      "reviewed": false,
+      "light": "Ánh sáng gián tiếp rất sáng hoặc nắng nhẹ trực tiếp gần cửa sổ hướng Đông/Nam.",
+      "humidity_text": "Độ ẩm thấp đến trung bình (30–50%), chịu khô hạn tốt.",
+      "temp_text": "18–29°C, tránh để cây dưới 10°C.",
+      "soil": "Đất trồng xương rồng/sen đá thoát nước tốt, trộn thêm cát thô hoặc đá Perlite.",
+      "dry_rule": "Kiểm tra đất khô hoàn toàn sâu xuống đáy chậu trước khi tưới lại.",
+      "water_interval_days": [14, 21],
+      "pets": {
+        "level": "toxic",
+        "note": "Độc nhẹ đến trung bình đối với chó và mèo (chứa saponin và anthraquinone gây nôn mửa, tiêu chảy)."
+      },
+      "sources": [
+        "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/aloe"
+      ]
+    }
   },
   "calathea_lancifolia": {
-    "display_name": "Calathea Lancifolia",
+    "display_name": "Đuôi công lá dài",
     "species_latin": "Goeppertia insignis",
-    "category": "leaf"
+    "category": "leaf",
+    "care": {
+      "reviewed": false,
+      "light": "Ánh sáng gián tiếp trung bình đến sáng; tránh nắng trực tiếp làm cháy và bạc màu lá.",
+      "humidity_text": "Độ ẩm cao (55–75%), nên đặt gần máy tạo ẩm hoặc khay sỏi nước để tránh khô mép lá.",
+      "temp_text": "18–26°C, tránh gió lùa lạnh hoặc luồng gió điều hòa trực tiếp.",
+      "soil": "Giá thể giữ ẩm nhưng tơi xốp: vỏ thông vụn, xơ dừa, đá Perlite và phân trùn quế.",
+      "dry_rule": "Tưới khi lớp đất mặt khô khoảng 2–3 cm; không để bầu đất khô kiệt hoàn toàn.",
+      "water_interval_days": [5, 8],
+      "pets": {
+        "level": "safe",
+        "note": "Hoàn toàn không độc hại với chó và mèo theo ASPCA."
+      },
+      "sources": [
+        "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/rattlesnake-plant"
+      ]
+    }
   },
   "calathea_orbifolia": {
-    "display_name": "Calathea Orbifolia",
+    "display_name": "Đuôi công lá tròn",
     "species_latin": "Goeppertia orbifolia",
-    "category": "leaf"
+    "category": "leaf",
+    "care": {
+      "reviewed": false,
+      "light": "Ánh sáng tán xạ trung bình; ánh sáng quá gắt sẽ làm cháy sém và cuốn mép lá.",
+      "humidity_text": "Độ ẩm cao (60–80%), rất nhạy cảm với không khí khô và nước máy chứa clo/flo.",
+      "temp_text": "18–25°C, giữ nhiệt độ ổn định.",
+      "soil": "Hỗn hợp giàu hữu cơ, thoáng khí (xơ dừa xử lý, vỏ thông, Perlite, than củi).",
+      "dry_rule": "Tưới khi lớp mặt đất khô khoảng 2–3 cm, ưu tiên dùng nước lọc hoặc nước mưa.",
+      "water_interval_days": [5, 8],
+      "pets": {
+        "level": "safe",
+        "note": "An toàn, không độc với chó và mèo theo ASPCA."
+      },
+      "sources": [
+        "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/peacock-plant"
+      ]
+    }
   },
   "dracaena_marginata": {
-    "display_name": "Dracaena Marginata",
+    "display_name": "Phất dụ rồng",
     "species_latin": "Dracaena reflexa var. angustifolia",
-    "category": "leaf"
+    "category": "leaf",
+    "care": {
+      "reviewed": false,
+      "light": "Ánh sáng gián tiếp từ trung bình đến sáng; chịu bóng bán phần tốt nhưng lá sẽ rũ hơn.",
+      "humidity_text": "Độ ẩm trung bình (40–60%), thích nghi tốt với môi trường trong nhà.",
+      "temp_text": "18–27°C, không chịu được sương giá hoặc nhiệt độ dưới 12°C.",
+      "soil": "Đất tơi xốp, thoát nước tốt (đất thịt nhẹ trộn xơ dừa và đá Perlite).",
+      "dry_rule": "Đợi lớp đất mặt khô sâu khoảng 4–5 cm (nửa chậu trên) rồi mới tưới.",
+      "water_interval_days": [7, 12],
+      "pets": {
+        "level": "toxic",
+        "note": "Độc với chó và mèo (chứa saponin gây nôn, chảy dãi, giãn đồng tử ở mèo)."
+      },
+      "sources": [
+        "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/madagascar-dragon-tree"
+      ]
+    }
   },
   "epiphyllum_anguliger": {
-    "display_name": "Epiphyllum Anguliger",
+    "display_name": "Xương rồng xương cá",
     "species_latin": "Disocactus anguliger",
-    "category": "leaf"
+    "category": "leaf",
+    "care": {
+      "reviewed": false,
+      "light": "Ánh sáng gián tiếp sáng hoặc nắng nhẹ buổi sáng; tránh nắng gắt chiều làm vàng thân.",
+      "humidity_text": "Độ ẩm trung bình đến cao (50–70%) do là loài xương rồng biểu sinh rừng nhiệt đới.",
+      "temp_text": "16–27°C.",
+      "soil": "Giá thể thoáng khí kiểu cây biểu sinh: vỏ thông nhỏ, xơ dừa, đá Perlite và một ít phân hữu cơ.",
+      "dry_rule": "Tưới khi lớp đất mặt khô khoảng 3–4 cm (khoảng 50% bầu đất đã khô).",
+      "water_interval_days": [7, 10],
+      "pets": {
+        "level": "safe",
+        "note": "Không độc hại với chó và mèo theo ASPCA."
+      },
+      "sources": [
+        "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/ric-rac-orchid-cactus"
+      ]
+    }
   },
   "monstera_deliciosa": {
-    "display_name": "Monstera Deliciosa",
+    "display_name": "Trầu bà lá xẻ",
     "species_latin": "Monstera deliciosa",
-    "category": "leaf"
+    "category": "leaf",
+    "care": {
+      "reviewed": false,
+      "light": "Ánh sáng gián tiếp sáng giúp lá xẻ thùy đẹp; tránh nắng gắt trực tiếp gây cháy lá.",
+      "humidity_text": "Độ ẩm trung bình đến cao (50–70%).",
+      "temp_text": "18–29°C.",
+      "soil": "Giá thể Aroid thoáng khí cao: vỏ thông, đá Perlite, xơ dừa cục và phân trùn quế.",
+      "dry_rule": "Kiểm tra lớp đất mặt khô sâu 4–5 cm (hoặc khô 50–70% chậu) trước khi tưới đẫm.",
+      "water_interval_days": [7, 10],
+      "pets": {
+        "level": "toxic",
+        "note": "Độc với chó và mèo do chứa tinh thể canxi oxalat không hòa tan gây kích ứng miệng và đường tiêu hóa."
+      },
+      "sources": [
+        "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/monstera-deliciosa"
+      ]
+    }
   },
   "parlor_palm": {
-    "display_name": "Cau tiểu trâm / Parlor Palm",
+    "display_name": "Cau tiểu trâm",
     "species_latin": "Chamaedorea elegans",
-    "category": "leaf"
+    "category": "leaf",
+    "care": {
+      "reviewed": false,
+      "light": "Ánh sáng gián tiếp yếu đến trung bình; phù hợp không gian văn phòng hoặc phòng ít nắng.",
+      "humidity_text": "Độ ẩm trung bình đến cao (50–65%), phun sương nhẹ định kỳ giúp hạn chế nhện đỏ.",
+      "temp_text": "18–26°C.",
+      "soil": "Đất tơi xốp, giữ ẩm nhẹ nhưng thoát nước tốt (mùn dừa, trấu hun, Perlite).",
+      "dry_rule": "Tưới khi lớp mặt đất khô khoảng 2–3 cm, tránh để chậu bị úng nước.",
+      "water_interval_days": [6, 9],
+      "pets": {
+        "level": "safe",
+        "note": "Hoàn toàn an toàn, không độc với chó và mèo theo ASPCA."
+      },
+      "sources": [
+        "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/parlor-palm"
+      ]
+    }
   },
   "sansevieria": {
-    "display_name": "Lưỡi hổ / Sansevieria",
+    "display_name": "Lưỡi hổ",
     "species_latin": "Dracaena trifasciata",
-    "category": "leaf"
+    "category": "leaf",
+    "care": {
+      "reviewed": false,
+      "light": "Thích nghi rộng từ ánh sáng yếu đến ánh sáng gián tiếp mạnh; phát triển nhanh nhất ở nơi sáng.",
+      "humidity_text": "Độ ẩm thấp đến trung bình (30–50%), không cần phun sương.",
+      "temp_text": "18–30°C, chịu nóng tốt nhưng nhạy cảm với lạnh dưới 10°C.",
+      "soil": "Giá thể thoát nước nhanh, giàu khoáng (đất trồng sen đá trộn Perlite/Pumice).",
+      "dry_rule": "Đợi đất khô hoàn toàn 100% đến đáy chậu rồi mới tưới lại để tránh thối rễ.",
+      "water_interval_days": [14, 21],
+      "pets": {
+        "level": "toxic",
+        "note": "Độc với chó và mèo (chứa saponin gây buồn nôn, nôn mửa và tiêu chảy nếu ăn phải)."
+      },
+      "sources": [
+        "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/snake-plant"
+      ]
+    }
   }
 }
